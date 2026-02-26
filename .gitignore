@@ -1,0 +1,7 @@
+node_modules
+.env
+recordings
+transcripts
+tasks
+bot-profile
+calendar

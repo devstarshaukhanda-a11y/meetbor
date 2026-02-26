@@ -1,0 +1,21 @@
+{
+  "name": "meeting-bot",
+  "version": "1.0.0",
+  "description": "Google Meet bot that auto-joins and records system audio to WAV, with optional Whisper transcription.",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "googleapis": "^131.0.0",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^22.15.0"
+  }
+}
